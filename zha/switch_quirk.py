@@ -448,7 +448,7 @@ CONFIGS = [
     "hdc8bbha;NovatoZRM01;BB4u;LC2;SC4f;RD2;",
     "m8f3z8ju;NovatoZRM02;BC3u;LC4;SC2f;RB5;SB4f;RD2;",
     "30jqysvd;NovatoZNR01;BB7u;LB1;SC2u;RB5;",
-    "c4muk4ys;TS0012-QS;BB4u;LC2;SD2u;RA0B6;SC3u;RC0D7;SLP;",
+    "c4muk4ys;TS0012-QS;BB4u;LC2;SD2u;RA0B6;SC3u;RC0D7;LP20;PD500;",
     "ol1uhvza;TS130F-NOV;BC3u;LC4;XC2B4f;CB5D2;",
     "aksyshpw;TS0003-C;BB1u;LD7;SC2u;RC0;SC3u;RB4;SD2u;RB5;",
     "tqlv4ug4;TS0001-custom;BD2u;LC0;SB4u;RC2;",
@@ -511,15 +511,15 @@ CONFIGS = [
     "l9brjwau;TS0002-BS-1;LD4i;SB5u;RC3;IC1;SD3u;RC2;ID7;M;",
     "qkixdnon;TS0003-BSDB;LC4i;SB5u;RC3;SC1u;RC2;SD3u;RD7;M;",
     "qkixdnon;TS0003-BSEED;LC4i;SB5u;RC3;SC1u;RC2;SD3u;RD7;M;",
-    "aetquff4;BSLR1;LC3;SB4u;RC0B6;IC2;M;SLP;",
-    "xk5udnd6;BSLR2;LC3;SB5u;RC0B6;ID2;SD4u;RA1D7;ID3;M;SLP;",
-    "xk5udnd6;Bseed-2-gang-2;LC3;SB5u;RC0B6;ID2;SD4u;RA1D7;ID3;M;SLP;",
-    "xk5udnd6;Bseed-2-gang-2-ED;LC3;SB5u;RC0B6;ID2;SD4u;RA1D7;ID3;M;SLP;",
-    "Bseed-2-gang-2;BSLR2;LC3;SB5u;RC0B6;ID2;SD4u;RA1D7;ID3;M;SLP;",
-    "Bseed-2-gang-2;Bseed-2-gang-2;LC3;SB5u;RC0B6;ID2;SD4u;RA1D7;ID3;M;SLP;",
-    "Bseed-2-gang-2;Bseed-2-gang-2-ED;LC3;SB5u;RC0B6;ID2;SD4u;RA1D7;ID3;M;SLP;",
-    "kfwhmnvc;BSLR3;LC3;SB5u;RC0B6;ID2;SB4u;RA1D7;IC2;SD4u;RA0C1;ID3;M;SLP;",
-    "kfwhmnvc;TS0013-2-BS;LC3;SB5u;RC0B6;ID2;SB4u;RA1D7;IC2;SD4u;RA0C1;ID3;M;SLP;",
+    "aetquff4;BSLR1;LC3;SB4u;RC0B6;IC2;M;PD0;",
+    "xk5udnd6;BSLR2;LC3;SB5u;RC0B6;ID2;SD4u;RA1D7;ID3;M;PD0;",
+    "xk5udnd6;Bseed-2-gang-2;LC3;SB5u;RC0B6;ID2;SD4u;RA1D7;ID3;M;PD0;",
+    "xk5udnd6;Bseed-2-gang-2-ED;LC3;SB5u;RC0B6;ID2;SD4u;RA1D7;ID3;M;PD0;",
+    "Bseed-2-gang-2;BSLR2;LC3;SB5u;RC0B6;ID2;SD4u;RA1D7;ID3;M;PD0;",
+    "Bseed-2-gang-2;Bseed-2-gang-2;LC3;SB5u;RC0B6;ID2;SD4u;RA1D7;ID3;M;PD0;",
+    "Bseed-2-gang-2;Bseed-2-gang-2-ED;LC3;SB5u;RC0B6;ID2;SD4u;RA1D7;ID3;M;PD0;",
+    "kfwhmnvc;BSLR3;LC3;SB5u;RC0B6;ID2;SB4u;RA1D7;IC2;SD4u;RA0C1;ID3;M;PD0;",
+    "kfwhmnvc;TS0013-2-BS;LC3;SB5u;RC0B6;ID2;SB4u;RA1D7;IC2;SD4u;RA0C1;ID3;M;PD0;",
     "ysdv91bk;TS0001-BSMN;LA0i;SC3u;RC2;M;",
     "mklgayek;TS0002-BSMN;LA0i;SC3u;RC2;SB7u;RB4;M;",
     "7aqaupa9;TS0003-BSMN;LA0i;SC3u;RC2;SB7u;RB4;SB5u;RC0;M;",
@@ -553,6 +553,7 @@ CONFIGS = [
     "qq9ahj6z;TS0001-IHS-T;LC4i;SB4U;RC3;M;",
     "zxrfobzw;TS0002-IHS-T;LC4i;SC0U;RC2;SB5U;RD2;M;",
     "ju82pu2b;TS0003-IHS-T;LC4i;SC0u;RC2;SB4u;RC3;SB5u;RD2;M;",
+    "ptjcjise;TS0002-IND-T;LD4i;SC3u;RC2;SB7u;RB4;M;",
     "dlp6yvs8;LerLink-2-gang;SA0u;RB4;ID7;SB7u;RB5;ID2;M;",
     "qp7x8u3a;LerLink-3-gang;SA0u;RB4;ID7;SC2u;RC3;IB1;SB7u;RB5;ID2;M;",
     "sovlwiix;LerLink-4-gang;SB0u;RC2;IA5;SA0u;RC1;IA6;SA4u;RB1;ID0;SA3u;RC0;ID1;M;",
@@ -592,6 +593,7 @@ CONFIGS = [
     "lsunm46z;TS0003-PS;LC2;SA3u;RA4;IC0;SA6u;RB0;IA0;SB1u;RD1;IC1;M;",
     "ns91oqaa;TS0011-RSH;SC3u;RC2D4;IB7;M;",
     "uprzndgg;TS0012-RSH;SC3u;RC2D4;IB7;SD2u;RB5C4;ID7;M;",
+    "0t4zjtia;TS0001-0T4-T;SC3u;RC2;M;",
     "b7s7xsow;TS0001-TA;SC2u;RC3;IB1;M;",
     "ehgouyvu;TS0001-TA1;SC2u;RC3;IB1;M;",
     "ehgouyvu;TS0001-LS;SC2u;RC3;IB1;M;",
@@ -603,10 +605,10 @@ CONFIGS = [
     "u6ocpapf;TS0001-CUS;LB1;SC3u;RD2;M;",
     "gbdxbmwz;TS0004-CUS;LB1;SC3u;RD2;SD7u;RB5;SC2u;RB4;SB7u;RC0;M;",
     "nrdwow8a;TS0003-TB;LC4i;SD3u;RC2;SD7u;RC3;SD4u;RD2;M;",
-    "zmlunnhy;Zemi-2-gang;SC3u;RC2D4;IB7;SD2u;RB5C4;ID7;LP50;M;",
-    "zmlunnhy;Zemi-2-gang-ED;SC3u;RC2D4;IB7;SD2u;RB5C4;ID7;LP50;M;",
-    "Zemi-2-gang;Zemi-2-gang;SC3u;RC2D4;IB7;SD2u;RB5C4;ID7;LP50;M;",
-    "Zemi-2-gang;Zemi-2-gang-ED;SC3u;RC2D4;IB7;SD2u;RB5C4;ID7;LP50;M;",
+    "zmlunnhy;Zemi-2-gang;SC3u;RC2D4;IB7;SD2u;RB5C4;ID7;LP10;M;",
+    "zmlunnhy;Zemi-2-gang-ED;SC3u;RC2D4;IB7;SD2u;RB5C4;ID7;LP10;M;",
+    "Zemi-2-gang;Zemi-2-gang;SC3u;RC2D4;IB7;SD2u;RB5C4;ID7;LP10;M;",
+    "Zemi-2-gang;Zemi-2-gang-ED;SC3u;RC2D4;IB7;SD2u;RB5C4;ID7;LP10;M;",
     "ilauzyjm;TS0011-ZS;SB0u;RD1A4;IA6;M;",
     "rbl8c85w;TS0012-ZS;SA0u;RD1A4;IC1;SB1u;RC0C2;IA5;M;",
 ]
@@ -621,7 +623,11 @@ for config in CONFIGS:
     cover_cnt = 0
     has_dedicated_net_led = False
     for peripheral in peripherals:
-        if peripheral == "SLP":
+        if peripheral == "M":
+            continue
+        if peripheral[:2] == "LP":
+            continue
+        if peripheral[:2] == "PD":
             continue
         if peripheral[0] == "R":
             relay_cnt += 1
@@ -635,6 +641,8 @@ for config in CONFIGS:
             indicators_cnt += 1
         if peripheral[0] == 'L':
             has_dedicated_net_led = True
+        if peripheral[:2] == "BT":
+            continue
 
     builder =  QuirkBuilder(zb_manufacturer, zb_model)
 
